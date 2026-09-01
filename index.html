@@ -1,0 +1,2036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FINOVA ADVISORY - Finance | Tax | Compliance</title>
+
+  <!-- Google Fonts: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* ==========================================================
+       1. COLOR PALETTE & GLOBAL STYLES
+       ========================================================== */
+    :root {
+      --dark-navy: #071220;
+      --navy-card: #0e223b;
+      --gold-primary: #d59a31;
+      --gold-hover: #b88223;
+      --gold-bright: #ffd25f;
+      --gold-light: #fdf8ed;
+      --gold-glow: rgba(213, 154, 49, 0.25);
+      --text-white: #ffffff;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --text-light-muted: #94a3b8;
+      --bg-light: #eef2f5;
+      --card-bg: #ffffff;
+      --border-color: #dde4ea;
+      --soft-ash: #f6f7f9;
+      --font-main: 'Montserrat', sans-serif;
+      --card-shadow: 0 14px 32px -18px rgba(7, 18, 32, 0.22), 0 10px 20px -12px rgba(7, 18, 32, 0.08);
+      --hover-shadow: 0 24px 40px -18px rgba(7, 18, 32, 0.18);
+      --transition-smooth: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: var(--font-main);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(180deg, #edf1f4 0%, #f6f7f9 50%, #eef2f5 100%);
+      color: var(--text-dark);
+      overflow-x: hidden;
+      line-height: 1.6;
+      transition: background 0.5s ease;
+    }
+
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-subtitle {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--dark-navy);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      position: relative;
+      display: inline-block;
+      opacity: 0.96;
+      transition: all 0.4s ease;
+    }
+
+    .section-subtitle::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 40px;
+      height: 3px;
+      background-color: var(--gold-primary);
+      border-radius: 2px;
+      transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .section-subtitle:hover::after {
+      width: 80px;
+    }
+
+    /* ==========================================================
+       2. HEADER & NAVIGATION
+       ========================================================== */
+    header {
+      background: linear-gradient(180deg, #071220 0%, #0d1d2f 100%);
+      width: 100%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 12px 30px rgba(7, 18, 32, 0.18);
+      transition: all 0.3s ease;
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      min-height: 88px;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(213, 154, 49, 0.18);
+      background: rgba(255, 255, 255, 0.02);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.06);
+      transition: var(--transition-smooth);
+      min-height: 58px;
+      width: clamp(130px, 18vw, 220px);
+      max-width: 220px;
+      flex-shrink: 0;
+    }
+
+    .brand-logo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 220px;
+      object-fit: contain;
+    }
+
+    .brand-logo:hover {
+      transform: translateY(-1px);
+      border-color: rgba(213, 154, 49, 0.3);
+      background: rgba(213, 154, 49, 0.04);
+    }
+
+    .brand-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-name {
+      color: var(--text-white);
+      font-weight: 900;
+      font-size: 20px;
+      letter-spacing: 1.8px;
+      line-height: 1.05;
+    }
+
+    .brand-sub {
+      color: var(--gold-primary);
+      font-weight: 800;
+      font-size: 8px;
+      letter-spacing: 3px;
+      margin-top: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      align-items: center;
+      margin: 0 auto;
+      height: 100%;
+    }
+
+    .nav-links a {
+      color: #eaf1ff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      padding: 10px 0;
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 2.5px;
+      background-color: var(--gold-primary);
+      border-radius: 2px;
+      transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-primary);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-links a.active {
+      color: var(--gold-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    .phone-link {
+      color: #f3f7ff;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      transition: var(--transition-smooth);
+      white-space: nowrap;
+    }
+
+    .phone-link:hover {
+      color: var(--gold-primary);
+      border-color: rgba(213, 154, 49, 0.4);
+      background: rgba(213, 154, 49, 0.06);
+      transform: translateY(-1px);
+    }
+
+    .phone-link i {
+      color: var(--gold-primary);
+      font-size: 12px;
+    }
+
+    .btn-consultation {
+      background: linear-gradient(135deg, var(--gold-primary), var(--gold-hover));
+      color: var(--text-white);
+      padding: 13px 18px;
+      border-radius: 10px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: var(--transition-smooth);
+      box-shadow: 0 6px 18px rgba(213, 154, 49, 0.3);
+      cursor: pointer;
+      border: none;
+      white-space: nowrap;
+    }
+
+    .btn-consultation:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(213, 154, 49, 0.4);
+    }
+
+    /* Mobile Hamburger Icon */
+    .mobile-menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--text-white);
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    @keyframes slideInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes scaleIn {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Scroll Reveal Animations */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .scroll-reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .scroll-reveal-left {
+      opacity: 0;
+      transform: translateX(-60px);
+      transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .scroll-reveal-left.active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .scroll-reveal-right {
+      opacity: 0;
+      transform: translateX(60px);
+      transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .scroll-reveal-right.active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .stagger-item {
+      transition-delay: 0.1s;
+    }
+
+    .stagger-item:nth-child(2) {
+      transition-delay: 0.2s;
+    }
+
+    .stagger-item:nth-child(3) {
+      transition-delay: 0.3s;
+    }
+
+    .stagger-item:nth-child(4) {
+      transition-delay: 0.4s;
+    }
+
+    .stagger-item:nth-child(5) {
+      transition-delay: 0.5s;
+    }
+
+    .stagger-item:nth-child(6) {
+      transition-delay: 0.6s;
+    }
+
+    /* Animations for Hero Section */
+    .hero-title {
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1.2;
+      letter-spacing: -0.5px;
+      animation: slideInDown 0.8s ease;
+    }
+
+    .hero-description {
+      font-size: 15px;
+      color: var(--text-light-muted);
+      line-height: 1.6;
+      max-width: 540px;
+      animation: slideInUp 0.9s ease 0.2s both;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-top: 5px;
+      flex-wrap: wrap;
+      animation: slideInUp 1s ease 0.4s both;
+    }
+    .hero-section {
+      position: relative;
+      width: 100%;
+      min-height: 520px;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(255, 210, 95, 0.18), transparent 22%),
+        radial-gradient(circle at 85% 20%, rgba(213, 154, 49, 0.1), transparent 30%),
+        radial-gradient(circle at 80% 80%, rgba(213, 154, 49, 0.08), transparent 35%),
+        linear-gradient(180deg, #040d18 0%, #0a1524 20%, #0d1a28 40%, #091220 65%, #061018 100%);
+      display: flex;
+      align-items: center;
+      padding: 40px 0 36px;
+      overflow: hidden;
+      box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.2), inset 0 -30px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-container {
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-left-content {
+      color: var(--text-white);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero-tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      background: rgba(213, 154, 49, 0.1);
+      padding: 6px 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(213, 154, 49, 0.3);
+      width: fit-content;
+    }
+
+    .hero-title {
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1.2;
+      letter-spacing: -0.5px;
+      animation: slideInDown 0.8s ease;
+    }
+
+    .hero-title span {
+      color: var(--gold-primary);
+    }
+
+    .hero-description {
+      font-size: 15px;
+      color: var(--text-light-muted);
+      line-height: 1.6;
+      max-width: 540px;
+      animation: slideInUp 0.9s ease 0.2s both;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-top: 5px;
+      flex-wrap: wrap;
+    }
+
+    .btn-hero-primary {
+      background: linear-gradient(135deg, var(--gold-primary), var(--gold-hover));
+      color: var(--text-white);
+      padding: 13px 28px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 8px 18px rgba(213, 154, 49, 0.18);
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-hero-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(213, 154, 49, 0.28);
+    }
+
+    .btn-hero-outline {
+      border: 2px solid #f4c85d;
+      background: linear-gradient(135deg, #f6cf63 0%, #edbb46 52%, #dd9e2d 100%);
+      color: #071220;
+      padding: 13px 28px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: var(--transition-smooth);
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(255, 194, 95, 0.20);
+    }
+
+    .btn-hero-outline:hover {
+      border-color: #f8d979;
+      color: #071220;
+      background: linear-gradient(135deg, #f7d977 0%, #eec15d 52%, #d78b20 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255, 194, 95, 0.26);
+    }
+
+    .hero-features-inline {
+      display: flex;
+      gap: 24px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    .hero-feature-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #f2c85a;
+      text-shadow: 0 0 10px rgba(242, 200, 90, 0.18);
+      letter-spacing: 0.2px;
+    }
+
+    .hero-feature-pill i {
+      color: var(--gold-bright);
+    }
+
+    .hero-right-laptop {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    .laptop-frame {
+      width: 100%;
+      max-width: 620px;
+      height: 360px;
+      border-radius: 14px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65), 0 0 30px rgba(213, 154, 49, 0.15);
+      border: 3px solid rgba(255, 255, 255, 0.1);
+      background: #000;
+      overflow: hidden;
+      transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      animation: scaleIn 1s ease 0.3s both;
+    }
+
+    .laptop-frame:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.75), 0 0 40px rgba(213, 154, 49, 0.25);
+    }
+
+    .laptop-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ==========================================================
+       4. STATS COUNTER BAR
+       ========================================================== */
+    .stats-section {
+      background: linear-gradient(180deg, rgba(246,247,249,0.9) 0%, rgba(238,242,245,0.96) 100%);
+      padding: 40px 0;
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: 0 12px 24px rgba(7, 18, 32, 0.03);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+
+    .stat-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 10px;
+      transition: var(--transition-smooth);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .stat-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background-color: var(--gold-light);
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+
+    .stat-number {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--dark-navy);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    /* ==========================================================
+       5. MAIN CONTENT LAYOUT
+       ========================================================== */
+    .main-content-section {
+      background: linear-gradient(180deg, #f4f6f8 0%, #eef2f5 100%);
+      padding: 70px 0;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 330px;
+      gap: 40px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .service-card {
+      background: linear-gradient(180deg, #ffffff 0%, #f7f9fb 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 32px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: var(--card-shadow);
+      transition: var(--transition-smooth);
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--hover-shadow);
+      border-color: rgba(213, 154, 49, 0.35);
+    }
+
+    .service-icon {
+      font-size: 32px;
+      color: var(--gold-primary);
+      margin-bottom: 20px;
+      background: var(--gold-light);
+      width: 68px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--gold-primary);
+      color: var(--text-white);
+    }
+
+    .service-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 12px;
+    }
+
+    .service-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+
+    .service-link {
+      color: var(--gold-primary);
+      font-size: 11.5px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: 0.8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-transform: uppercase;
+      transition: var(--transition-smooth);
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    .service-card:hover .service-link {
+      gap: 10px;
+      color: var(--gold-hover);
+    }
+
+    /* Dashboard Banner */
+    .dashboard-banner {
+      background-color: var(--navy-card);
+      border-radius: 14px;
+      padding: 32px;
+      color: var(--text-white);
+      box-shadow: 0 15px 35px rgba(7, 18, 32, 0.15);
+    }
+
+    .dashboard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      padding-bottom: 14px;
+    }
+
+    .dashboard-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+    }
+
+    .dashboard-filter {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: var(--text-white);
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: var(--transition-smooth);
+    }
+
+    .dashboard-filter:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .dashboard-metrics {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+    }
+
+    .metric-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .metric-icon {
+      font-size: 22px;
+      color: var(--gold-primary);
+      margin-top: 2px;
+    }
+
+    .metric-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .metric-label {
+      font-size: 11px;
+      color: var(--text-light-muted);
+      margin-bottom: 4px;
+      font-weight: 500;
+    }
+
+    .metric-value {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 2px;
+    }
+
+    .metric-sub {
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .text-green { color: #10b981; }
+    .text-red { color: #f43f5e; }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .sidebar-card {
+      background: linear-gradient(180deg, #ffffff 0%, #f8f9fb 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .sidebar-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--dark-navy);
+      margin-bottom: 20px;
+      text-align: center;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    .sidebar-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 2px;
+      background-color: var(--gold-primary);
+    }
+
+    .industry-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .industry-list li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-dark);
+      padding: 6px 0;
+      border-bottom: 1px dashed var(--border-color);
+      transition: var(--transition-smooth);
+    }
+
+    .industry-list li:hover {
+      color: var(--gold-primary);
+      transform: translateX(4px);
+    }
+
+    .industry-list i {
+      color: var(--gold-primary);
+      font-size: 16px;
+      width: 20px;
+    }
+
+    .custom-solution-card {
+      background-color: var(--dark-navy);
+      border-radius: 12px;
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--text-white);
+      box-shadow: var(--card-shadow);
+    }
+
+    .custom-solution-title {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .custom-solution-desc {
+      font-size: 13px;
+      color: var(--text-light-muted);
+      margin-bottom: 22px;
+      line-height: 1.6;
+    }
+
+    .btn-block-gold {
+      width: 100%;
+      background: linear-gradient(135deg, var(--gold-primary), var(--gold-hover));
+      color: var(--text-white);
+      padding: 13px 16px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-decoration: none;
+      display: inline-block;
+      text-transform: uppercase;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 4px 15px var(--gold-glow);
+      cursor: pointer;
+      border: none;
+    }}
+
+    .btn-block-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(213, 154, 49, 0.4);
+    }
+
+    /* ==========================================================
+       6. WORK PROCESS SECTION
+       ========================================================== */
+    .process-section {
+      background: linear-gradient(180deg, #f1f3f6 0%, #eef2f5 100%);
+      padding: 40px 0 80px 0;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+    }
+
+    .process-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      transition: transform 0.4s ease;
+    }
+
+    .process-step:hover {
+      transform: translateY(-5px);
+    }
+
+    .step-number {
+      width: 28px;
+      height: 28px;
+      background-color: var(--gold-primary);
+      color: var(--text-white);
+      border-radius: 50%;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      z-index: 2;
+      box-shadow: 0 3px 8px var(--gold-glow);
+    }
+
+    .step-icon-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      width: 100%;
+    }
+
+    .step-icon-circle {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 2px dashed var(--gold-primary);
+      background-color: var(--card-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--dark-navy);
+      font-size: 24px;
+      z-index: 2;
+      box-shadow: var(--card-shadow);
+      transition: var(--transition-smooth);
+    }
+
+    .process-step:hover .step-icon-circle {
+      border-style: solid;
+      background-color: var(--gold-primary);
+      color: var(--text-white);
+      transform: scale(1.05);
+    }
+
+    .step-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--dark-navy);
+      margin-bottom: 6px;
+    }
+
+    .step-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      max-width: 190px;
+    }
+
+    /* ==========================================================
+       7. TESTIMONIAL SLIDER & DUAL SECTION
+       ========================================================== */
+    .dual-section {
+      padding-bottom: 80px;
+    }
+
+    .dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+    }
+
+    .features-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .features-list li {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+      background: var(--card-bg);
+      padding: 14px 20px;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+      transition: var(--transition-smooth);
+    }
+
+    .features-list li:hover {
+      transform: translateX(5px);
+      border-color: rgba(213, 154, 49, 0.4);
+    }
+
+    .features-list i {
+      color: var(--gold-primary);
+      font-size: 18px;
+    }
+
+    .testimonial-wrapper {
+      position: relative;
+    }
+
+    .testimonial-container {
+      position: relative;
+      overflow: hidden;
+      min-height: 180px;
+    }
+
+    .testimonial-slide {
+      background: linear-gradient(180deg, #ffffff 0%, #f5f7fa 100%);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: var(--card-shadow);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateX(30px);
+      transition: all 0.5s ease-in-out;
+    }
+
+    .testimonial-slide.active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(0);
+      position: relative;
+    }
+
+    .quote-icon {
+      font-size: 26px;
+      color: var(--gold-primary);
+      margin-bottom: 12px;
+    }
+
+    .testimonial-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--dark-navy);
+    }
+
+    .testimonial-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 16px;
+      padding: 0 5px;
+    }
+
+    .nav-arrow {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 13px;
+      color: var(--dark-navy);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-smooth);
+    }
+
+    .nav-arrow:hover {
+      background: var(--gold-primary);
+      color: #fff;
+      border-color: var(--gold-primary);
+    }
+
+    .dots {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: #cbd5e1;
+      cursor: pointer;
+      transition: all 0.4s ease;
+    }
+
+    .dot.active {
+      background-color: var(--gold-primary);
+      width: 22px;
+      border-radius: 5px;
+    }
+
+    /* ==========================================================
+       8. BOTTOM CTA BAR
+       ========================================================== */
+    .cta-bar {
+      background: linear-gradient(135deg, #d59a31 0%, #b88223 100%);
+      padding: 32px 0;
+      color: var(--text-white);
+      box-shadow: 0 -5px 20px rgba(0,0,0,0.05);
+    }
+
+    .cta-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .cta-left {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .cta-icon {
+      font-size: 30px;
+      background: rgba(255, 255, 255, 0.2);
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cta-title {
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .cta-desc {
+      font-size: 13px;
+      opacity: 0.95;
+    }
+
+    .btn-dark {
+      background-color: var(--dark-navy);
+      color: var(--text-white);
+      padding: 13px 24px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-transform: uppercase;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 15px rgba(7, 18, 32, 0.3);
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-dark:hover {
+      background-color: #000;
+      transform: translateY(-2px);
+    }
+
+    .cta-contacts {
+      display: flex;
+      gap: 32px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .contact-item i {
+      font-size: 18px;
+      background: rgba(255, 255, 255, 0.18);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-text-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      opacity: 0.9;
+      font-weight: 600;
+    }
+
+    .contact-text-val {
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+
+    /* ==========================================================
+       9. FOOTER
+       ========================================================== */
+    footer {
+      background-color: var(--dark-navy);
+      color: var(--text-white);
+      padding: 65px 0 25px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .footer-col-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      color: var(--gold-primary);
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      color: var(--text-light-muted);
+      text-decoration: none;
+      font-size: 13px;
+      transition: var(--transition-smooth);
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-primary);
+      padding-left: 4px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 14px;
+    }
+
+    .social-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      text-decoration: none;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .social-icon:hover {
+      background-color: var(--gold-primary);
+      transform: translateY(-4px) scale(1.1);
+      box-shadow: 0 8px 20px rgba(213, 154, 49, 0.3);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 25px;
+      font-size: 12px;
+      color: var(--text-light-muted);
+    }
+
+    .footer-bottom i {
+      color: #ef4444;
+    }
+
+    /* ==========================================================
+       10. FULL RESPONSIVE BREAKPOINTS
+       ========================================================== */
+    @media (max-width: 1200px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 992px) {
+      .nav-container {
+        position: relative;
+      }
+
+      .hero-container { grid-template-columns: 1fr; gap: 40px; }
+      .hero-left-content { text-align: center; align-items: center; }
+      .hero-description { max-width: 100%; }
+      .hero-buttons { justify-content: center; }
+      .hero-features-inline { justify-content: center; }
+      
+      .main-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+      .dashboard-metrics { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .process-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+      .dual-grid { grid-template-columns: 1fr; gap: 40px; }
+      
+      .cta-container { flex-direction: column; gap: 24px; text-align: center; }
+      .cta-left { flex-direction: column; }
+      .cta-contacts { flex-wrap: wrap; justify-content: center; }
+      
+      /* Mobile Nav Drawer */
+      .mobile-menu-toggle {
+        display: block;
+        position: relative;
+        z-index: 1300;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 12px);
+        left: 12px;
+        right: 12px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        width: auto;
+        list-style: none;
+        background: #0b1c2d;
+        border: 1px solid rgba(213, 154, 49, 0.35);
+        border-radius: 18px;
+        box-shadow: 0 18px 38px rgba(7, 18, 32, 0.35);
+        padding: 18px 14px;
+        z-index: 1200;
+      }
+
+      .nav-links li {
+        width: 100%;
+        background: #12273d;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+      }
+
+      .nav-links a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 14px 16px;
+        border-radius: 10px;
+        background: #12273d !important;
+        color: #f6f7fb;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        font-size: 12px;
+        letter-spacing: 1.2px;
+        text-align: center;
+        box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+      }
+
+      .nav-links a::after {
+        display: none;
+      }
+
+      .nav-links a:hover,
+      .nav-links a:focus,
+      .nav-links a.active {
+        background: #12273d !important;
+        border-color: rgba(213, 154, 49, 0.35);
+        color: var(--gold-primary);
+      }
+
+      .nav-links.mobile-open {
+        display: flex;
+      }
+
+      .nav-actions { display: none; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-container {
+        gap: 10px;
+        padding: 14px 18px;
+      }
+
+      .brand-logo {
+        width: clamp(110px, 34vw, 160px);
+        max-width: 160px;
+        padding: 8px 10px;
+      }
+
+      .hero-title { font-size: 32px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .dashboard-metrics { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+    }
+
+    @media (max-width: 480px) {
+      .nav-container {
+        min-height: 70px;
+      }
+
+      .brand-logo {
+        width: clamp(96px, 38vw, 140px);
+        max-width: 140px;
+        padding: 7px 8px;
+      }
+
+      .hero-title { font-size: 26px; }
+      .laptop-frame { height: 240px; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .dashboard-metrics { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .cta-contacts { flex-direction: column; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER NAVIGATION WITH EMBEDDED LOGO MARK -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand-logo" aria-label="Finova Advisory home">
+        <img src="logo (2).svg" alt="Finova Advisory logo" width="220" height="70" style="display:block; object-fit:contain;" />
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="active">HOME</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#process">PROCESS</a></li>
+        <li><a href="#why-us">WHY US</a></li>
+        <li><a href="#contact" class="open-form-trigger">CONTACT US</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/923216873163?text=Hello%20Finova%20Advisory%2C%20I%20want%20to%20book%20a%20consultation." class="phone-link" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-phone"></i> +92 321 6873163
+        </a>
+        <button class="btn-consultation open-form-trigger" type="button">GET A FREE CONSULTATION</button>
+      </div>
+
+      <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-container">
+      
+      <div class="hero-left-content">
+        <div class="hero-tagline">
+          <i class="fa-solid fa-shield-halved"></i> Trusted Financial Experts
+        </div>
+        
+        <h1 class="hero-title">
+          Strategic Finance. <br><span>Stronger Controls.</span> <br>Smarter Business.
+        </h1>
+        
+        <p class="hero-description">
+          Finova Advisory empowers businesses with CFO Advisory, Internal Controls, Fraud Risk Detection, Tax Compliance, Financial Systems, and Business Process Improvement—helping organizations strengthen financial performance, reduce risk, improve efficiency, and make better business decisions.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="btn-hero-primary open-form-trigger" type="button">OUR SERVICES <i class="fa-solid fa-arrow-right"></i></button>
+          <button class="btn-hero-outline open-form-trigger" type="button">BOOK A CONSULTATION</button>
+        </div>
+
+        <div class="hero-features-inline">
+          <div class="hero-feature-pill">
+            <i class="fa-solid fa-circle-check"></i> Risk Reduction
+          </div>
+          <div class="hero-feature-pill">
+            <i class="fa-solid fa-circle-check"></i> Financial Confidence
+          </div>
+          <div class="hero-feature-pill">
+            <i class="fa-solid fa-circle-check"></i> Sustainable Growth
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right-laptop">
+        <div class="laptop-frame">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80" alt="Dashboard Analytics Showcase">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+          <div>
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Happy Clients<br>Across Pakistan</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <div>
+            <div class="stat-number">20+</div>
+            <div class="stat-label">Projects Completed<br>Successfully</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-chart-simple"></i></div>
+          <div>
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Years of Combined<br>Experience</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-handshake"></i></div>
+          <div>
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Industries<br>We Serve</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="main-content-section" id="services">
+    <div class="container">
+      <div class="main-grid">
+        
+        <div>
+          <div class="section-subtitle">OUR CORE EXPERTISE</div>
+          <div class="services-grid">
+            <div class="service-card">
+              <i class="fa-solid fa-user-tie service-icon"></i>
+              <div class="service-title">CFO Advisory</div>
+              <div class="service-desc">Strategic financial guidance, budgeting, forecasting, cash-flow management, financial planning, and decision support.</div>
+              <button class="service-link open-form-trigger">LEARN MORE <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="service-card">
+              <i class="fa-solid fa-shield-halved service-icon"></i>
+              <div class="service-title">Internal Controls</div>
+              <div class="service-desc">Designing and strengthening financial controls, approval processes, segregation of duties, reconciliations, and governance frameworks.</div>
+              <button class="service-link open-form-trigger">LEARN MORE <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="service-card">
+              <i class="fa-solid fa-magnifying-glass service-icon"></i>
+              <div class="service-title">Fraud Risk Detection</div>
+              <div class="service-desc">Identifying financial irregularities, control weaknesses, transaction risks, and potential fraud exposure through systematic review and analysis.</div>
+              <button class="service-link open-form-trigger">LEARN MORE <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="service-card">
+              <i class="fa-regular fa-file-lines service-icon"></i>
+              <div class="service-title">Tax & Compliance</div>
+              <div class="service-desc">Practical tax planning, compliance, reporting, withholding tax, and regulatory support to help businesses remain compliant and financially efficient.</div>
+              <button class="service-link open-form-trigger">LEARN MORE <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="service-card">
+              <i class="fa-solid fa-gear service-icon"></i>
+              <div class="service-title">Financial Systems</div>
+              <div class="service-desc">Improving ERP, accounting, reporting, treasury, and financial data processes through better systems, automation, and management information.</div>
+              <button class="service-link open-form-trigger">LEARN MORE <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="service-card">
+              <i class="fa-solid fa-chart-line service-icon"></i>
+              <div class="service-title">Business Process Improvement</div>
+              <div class="service-desc">Analyzing existing workflows, eliminating inefficiencies, strengthening accountability, and developing processes aligned with your business model.</div>
+              <button class="service-link open-form-trigger">LEARN MORE <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Business Dashboard Banner -->
+          <div class="dashboard-banner">
+            <div class="dashboard-header">
+              <div class="dashboard-title">BUSINESS AT A GLANCE</div>
+              <button class="dashboard-filter">This Month <i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+            <div class="dashboard-metrics">
+              <div class="metric-item">
+                <i class="fa-regular fa-money-bill-1 metric-icon"></i>
+                <div class="metric-info">
+                  <span class="metric-label">Cash in Hand</span>
+                  <span class="metric-value">PKR 8.45M</span>
+                  <span class="metric-sub text-green">+12.5% vs last month</span>
+                </div>
+              </div>
+
+              <div class="metric-item">
+                <i class="fa-regular fa-file-lines metric-icon"></i>
+                <div class="metric-info">
+                  <span class="metric-label">Receivables</span>
+                  <span class="metric-value">PKR 15.78M</span>
+                  <span class="metric-sub text-green">+8.3% vs last month</span>
+                </div>
+              </div>
+
+              <div class="metric-item">
+                <i class="fa-solid fa-wallet metric-icon"></i>
+                <div class="metric-info">
+                  <span class="metric-label">Payables</span>
+                  <span class="metric-value">PKR 11.32M</span>
+                  <span class="metric-sub text-red">-4.7% vs last month</span>
+                </div>
+              </div>
+
+              <div class="metric-item">
+                <i class="fa-solid fa-chart-pie metric-icon"></i>
+                <div class="metric-info">
+                  <span class="metric-label">Current Ratio</span>
+                  <span class="metric-value">1.62</span>
+                  <span class="metric-sub text-green">Healthy</span>
+                </div>
+              </div>
+
+              <div class="metric-item">
+                <i class="fa-solid fa-chart-line metric-icon"></i>
+                <div class="metric-info">
+                  <span class="metric-label">Net Profit (MTD)</span>
+                  <span class="metric-value">PKR 2.35M</span>
+                  <span class="metric-sub text-green">+15.2% vs last month</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+          <div class="sidebar-card">
+            <div class="sidebar-title">INDUSTRIES WE SERVE</div>
+            <ul class="industry-list">
+              <li><i class="fa-solid fa-utensils"></i> Restaurants & Franchises</li>
+              <li><i class="fa-solid fa-boxes-packing"></i> Trading & Distribution</li>
+              <li><i class="fa-solid fa-store"></i> Retail Businesses</li>
+              <li><i class="fa-solid fa-city"></i> Construction & Contractors</li>
+              <li><i class="fa-solid fa-cart-shopping"></i> E-Commerce</li>
+              <li><i class="fa-solid fa-headset"></i> Services & Startups</li>
+            </ul>
+          </div>
+
+          <div class="custom-solution-card">
+            <div class="custom-solution-title">Need a Custom Solution?</div>
+            <div class="custom-solution-desc">We tailor our services to fit your business needs.</div>
+            <button class="btn-block-gold open-form-trigger" type="button">TALK TO AN EXPERT <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="section-subtitle">OUR APPROACH</div>
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="step-number">1</div>
+          <div class="step-icon-wrapper">
+            <div class="step-icon-circle"><i class="fa-regular fa-comment-dots"></i></div>
+          </div>
+          <div class="step-title">Understand</div>
+          <div class="step-desc">We understand your business, challenges, and financial objectives.</div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">2</div>
+          <div class="step-icon-wrapper">
+            <div class="step-icon-circle"><i class="fa-regular fa-clipboard"></i></div>
+          </div>
+          <div class="step-title">Analyze</div>
+          <div class="step-desc">We analyze your financial processes and identify gaps.</div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">3</div>
+          <div class="step-icon-wrapper">
+            <div class="step-icon-circle"><i class="fa-solid fa-shield-halved"></i></div>
+          </div>
+          <div class="step-title">Strengthen</div>
+          <div class="step-desc">We strengthen controls and build robust financial systems.</div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">4</div>
+          <div class="step-icon-wrapper">
+            <div class="step-icon-circle"><i class="fa-solid fa-gear"></i></div>
+          </div>
+          <div class="step-title">Implement</div>
+          <div class="step-desc">We implement solutions with precision and expertise.</div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">5</div>
+          <div class="step-icon-wrapper">
+            <div class="step-icon-circle"><i class="fa-solid fa-chart-line"></i></div>
+          </div>
+          <div class="step-title">Monitor</div>
+          <div class="step-desc">We monitor performance and support continuous improvement.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US & TESTIMONIALS -->
+  <section class="dual-section" id="why-us">
+    <div class="container">
+      <div class="dual-grid">
+        <div>
+          <div class="section-subtitle">OUR PROMISE</div>
+          <ul class="features-list">
+            <li><i class="fa-regular fa-circle-check"></i> We don't just identify problems</li>
+            <li><i class="fa-regular fa-circle-check"></i> We build stronger financial processes</li>
+            <li><i class="fa-regular fa-circle-check"></i> We strengthen controls and systems</li>
+            <li><i class="fa-regular fa-circle-check"></i> We support sustainable growth</li>
+            <li><i class="fa-regular fa-circle-check"></i> Building Financial Confidence Through Better Systems & Stronger Controls</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="section-subtitle">WHAT OUR CLIENTS SAY</div>
+          <div class="testimonial-wrapper">
+            <div class="testimonial-container">
+              <div class="testimonial-slide active">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p class="testimonial-text">
+                  "Finova Advisory's strategic guidance transformed our financial management. Their expertise in internal controls and fraud detection gave us the confidence to scale our operations safely."
+                </p>
+                <div class="testimonial-author">— Financial Director, Manufacturing Company</div>
+              </div>
+
+              <div class="testimonial-slide">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p class="testimonial-text">
+                  "Their CFO Advisory services provided the clarity we needed on cash flow and financial planning. They've been instrumental in our business growth and strategic decisions."
+                </p>
+                <div class="testimonial-author">— CEO, Tech Startup</div>
+              </div>
+
+              <div class="testimonial-slide">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p class="testimonial-text">
+                  "The business process improvement recommendations were invaluable. They streamlined our operations and eliminated inefficiencies we didn't even know existed."
+                </p>
+                <div class="testimonial-author">— Managing Director, Services Firm</div>
+              </div>
+            </div>
+
+            <div class="testimonial-nav">
+              <button class="nav-arrow prev-btn" id="prevSlide"><i class="fa-solid fa-chevron-left"></i></button>
+              <div class="dots" id="dotsContainer">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+              </div>
+              <button class="nav-arrow next-btn" id="nextSlide"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA BAR -->
+  <section class="cta-bar" id="contact">
+    <div class="container cta-container">
+      <div class="cta-left">
+        <i class="fa-regular fa-calendar-check cta-icon"></i>
+        <div>
+          <div class="cta-title">Ready to take control of your finances?</div>
+          <div class="cta-desc">Let's discuss how we can help your business grow.</div>
+        </div>
+        <button class="btn-dark open-form-trigger" type="button">SCHEDULE A MEETING <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+
+      <div class="cta-contacts">
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <div class="contact-text-label">Call Us</div>
+            <div class="contact-text-val">+92 321 6873163</div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-regular fa-envelope"></i>
+          <div>
+            <div class="contact-text-label">Email Us</div>
+            <div class="contact-text-val">finovaadvisory1@gmail.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="brand-logo" style="margin-bottom: 20px; display: inline-flex; align-items: center; justify-content: center;">
+            <img src="logo (2).svg" alt="Finova Advisory logo" width="240" height="75" style="display:block; object-fit:contain; filter: drop-shadow(0 4px 12px rgba(213, 154, 49, 0.2));" />
+          </a>
+          <p style="font-size: 13px; color: var(--text-muted); margin-top: 12px; line-height: 1.7; font-weight: 500;">Finance | Tax | Compliance | Business Solutions</p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">QUICK LINKS</div>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Process</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">RESOURCES</div>
+          <ul class="footer-links">
+            <li><a href="#">Tax Updates</a></li>
+            <li><a href="#">Financial Tools</a></li>
+            <li><a href="#">Guides</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">LEGAL</div>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">FOLLOW US</div>
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/in/finova-advisory-264b42432/" class="social-icon" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/finovaadvisory1?igsi=ejBocGxla2o4NDIx" class="social-icon" title="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1DvmS5hzXj/" class="social-icon" title="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://youtube.com/@finovaadvisory?si=1y7cEFnstnYNrZWX" class="social-icon" title="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://tiktok.com/@finova.advisory" class="social-icon" title="TikTok" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Finova Advisory. All Rights Reserved.</div>
+        <div>Designed with <i class="fa-solid fa-heart"></i> for business excellence.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const whatsappNumber = '923216873163';
+      const whatsappMessage = encodeURIComponent('Hello Finova Advisory, I want to book a consultation.');
+      const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+      const formTriggers = document.querySelectorAll('.open-form-trigger');
+
+      formTriggers.forEach(trigger => {
+        trigger.addEventListener('click', (e) => {
+          e.preventDefault();
+          window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+      });
+
+      /* ==========================================================
+         1. MOBILE MENU TOGGLE
+         ========================================================== */
+      const menuToggle = document.getElementById('menuToggle');
+      const navLinks = document.getElementById('navLinks');
+
+      function setMenuState(isOpen) {
+        navLinks.classList.toggle('mobile-open', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      }
+
+      menuToggle.addEventListener('click', () => {
+        const isOpen = !navLinks.classList.contains('mobile-open');
+        setMenuState(isOpen);
+      });
+
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          setMenuState(false);
+        });
+      });
+
+      /* ==========================================================
+         3. TESTIMONIAL SLIDER
+         ========================================================== */
+      const slides = document.querySelectorAll('.testimonial-slide');
+      const dots = document.querySelectorAll('.dot');
+      const prevBtn = document.getElementById('prevSlide');
+      const nextBtn = document.getElementById('nextSlide');
+      let currentIndex = 0;
+      let autoplayTimer;
+
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.remove('active');
+          dots[i].classList.remove('active');
+        });
+        
+        currentIndex = (index + slides.length) % slides.length;
+        slides[currentIndex].classList.add('active');
+        dots[currentIndex].classList.add('active');
+      }
+
+      function startAutoplay() {
+        autoplayTimer = setInterval(() => {
+          showSlide(currentIndex + 1);
+        }, 5000);
+      }
+
+      function resetAutoplay() {
+        clearInterval(autoplayTimer);
+        startAutoplay();
+      }
+
+      prevBtn.addEventListener('click', () => {
+        showSlide(currentIndex - 1);
+        resetAutoplay();
+      });
+
+      nextBtn.addEventListener('click', () => {
+        showSlide(currentIndex + 1);
+        resetAutoplay();
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          showSlide(i);
+          resetAutoplay();
+        });
+      });
+
+      startAutoplay();
+    });
+  </script>
+
+</body>
+</html>

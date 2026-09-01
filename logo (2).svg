@@ -1,0 +1,20 @@
+<svg width="400" height="120" viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="120" rx="12" fill="#0B132B"/>
+
+  <g transform="translate(24, 15)">
+    <path d="M 18 10 H 84 C 88.4 10 92 13.6 92 18 V 28 C 92 32.4 88.4 36 84 36 H 42 V 44 H 74 C 78.4 44 82 47.6 82 52 V 60 C 82 64.4 78.4 68 74 68 H 42 V 86 C 42 90.4 38.4 94 34 94 H 18 C 13.6 94 10 90.4 10 86 V 18 C 10 13.6 13.6 10 18 10 Z" fill="#FFFFFF"/>
+    
+    <g fill="#D59A31">
+      <rect x="48" y="74" width="7" height="14" rx="1.5" />
+      <rect x="58" y="64" width="7" height="24" rx="1.5" />
+      <rect x="68" y="54" width="7" height="34" rx="1.5" />
+      <path d="M 46 72 L 74 38 L 68 36 L 86 32 L 82 50 L 76 44 L 48 78 Z"/>
+    </g>
+  </g>
+
+  <g font-family="'Montserrat', 'Arial Black', sans-serif">
+    <text x="135" y="62" font-size="34" font-weight="900" fill="#FFFFFF" letter-spacing="3">FINOVA</text>
+    
+    <text x="136" y="85" font-size="12" font-weight="800" fill="#D59A31" letter-spacing="6">ADVISORY</text>
+  </g>
+</svg>
